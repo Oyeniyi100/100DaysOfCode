@@ -15,4 +15,6 @@ def fib2(n):
 
 if __name__ == "__main__":
     import sys
+import utils.transport
+import utils.session
     fib1(int(sys.argv[1]))
